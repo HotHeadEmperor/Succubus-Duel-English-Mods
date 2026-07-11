@@ -1,0 +1,21 @@
+This is a mod to add an extra bit of dialog, letting you lose to the Luka Maid during Charlotte's fight in the arena, translated into English by yours truly.
+
+--------
+WARNING:
+--------
+
+This mod replaces the base versions of both versions of Charlotte's scene cards. While this mod only adds to those without changing or deleting anything at the base level, be warned it does overwrite them, which runs the risk of breaking the translation in spots, in addition to not being easily combined with any other mods that replace the same file.
+
+---------
+Installing
+the Mod:
+---------
+
+Installation should be simple. Simply drag and drop the folder labeled CSV from the mod folder into the Succubus Duel folder with the folder by the same name (it should be the one with the game launcher.) Then choose to overwrite all files with identical names.
+
+---------
+Triggering
+the Scene:
+---------
+
+This scene can only be triggered in the Arena battle against Charlotte. To see this bit of extra dialog, the protagonist needs to choose to masturbate, targeting Charlotte. Then, when the option boxes pop up, choose the maid.

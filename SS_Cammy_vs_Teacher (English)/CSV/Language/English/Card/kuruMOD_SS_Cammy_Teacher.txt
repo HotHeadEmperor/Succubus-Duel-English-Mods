@@ -1,0 +1,188 @@
+default
+本編開始,Start the story
+諸注意,Important notice
+こんなところにいられるか！,Get me out of here!
+本編開始,Start the story
+街へもどります。,Returning to town
+本編設定について、MOD作者の理解が甘い部分がある場合があります。\nあくまで二次創作として、優しいまなざしでお楽しみください。,This is a work of fan fiction. As a result; there may be moments the creator's understanding of the setting and characters varies from those of the original work's author. Please enjoy it as the derivative work it is.
+あははっ♪おっさき～♪,Ahaha~♪ Hurry up; slowpoke!♪
+ちょっwまってよ～ww,Wait for me!
+おいお前ら！廊下は走るなっ！,Hey; you two! No running in the halls!
+あっやばっ！にっげろ～～♪,Uh oh; busted! Run away~♪
+ちょwおいてくなし～ww,Don't leave me behind!
+こら待て！...くそっ、あいつら逃げ足だけは速いんだよな...,Hey; wait...! Damn it; they're even faster when they're running away...
+俺はこの春から、念願の教師デビューを果たした。,After years of working; I finally got my first job as a teacher this spring.
+俺は教師になるのが子供のときからの夢だった。\n生徒たちとぶつかりながらも傍で成長を支える...\nそんなカッコイイ大人の姿が、俺の憧れだった。,Becoming a teacher had always been my dream; ever since I was a child. Supporting students' growth while butting heads from time to time... That was the kind of cool adult I always wanted to be..
+（まぁ、あれはただの小説だったけど...）,(At least; that was how the books made it look...)
+俺は一生懸命勉強し、教師養成学校では主席の成績で卒業した。\nそしてやっとの思いで赴任に至ったのだが...,I studied hard and graduated from my school at the top of my class; and after a lot of effort; I finally got assigned to a school...
+（まさか、赴任先が<color=#FA91FF>女子校</color>とは...）,(But after all that; my assignment was to an all-girls school...)
+俺の思い描いた教師イメージは、完全に<color=#6CF8FF>男子生徒</color>とのやりとりだった。\nしかし実際は、<color=#FA91FF>女子校</color>。生徒は<color=#FA91FF>女子</color>しかいない。\n同僚からはなぜか羨ましがられたが...,The image I had in mind of me as a teacher was always focused on how I would interact with male students. Instead; in reality; I ended up at an all-girls school; without a boy in sight. My colleagues seemed jealous of me for some reason...
+（まぁ、生徒を選り好みするのはいい先生じゃないよな！\n　...ん？あいつは...）,(Still; a real teacher doesn't get to pick and choose their students; right? Huh? Hey; that's...)
+ん？何か用？せ・ん・せ❤,Hmm? Did you need something? Oh! Hey; teach!❤
+こいつはキャミー。\n俺の担当する中では一番の<color=#BD00FF>問題児</color>だ。\nなんといっても不真面目で、素行が悪く、成績も当然悪い。,This is Cammy. Among the students I'm in charge of; she's the biggest troublemaker by far. After all; she's irresponsible; has bad behavior; and of course; her grades are terrible.
+なんか、お前が<color=#FF7E00>酒場</color>を出入りしてるってウワサを聞いたんだが...\nあそこは子供が行くようなところじゃ...,I heard a rumor that you've been hanging out at a bar... That's not a place students like you should be going...
+なぁんだ、いつもの説教～？\nそんなの知らないって言ってるじゃない。\n生徒の言うこと、信用できないの～？,Ugh; is this the usual lecture? I'm telling you; I don't know anything about that. What; can't trust what your students say?
+お前...自分の普段の行いを思い出してみろよ...\nそれに、目上の人には敬語つかえ！,You... Think about how you act; and tell me I should believe you. And show some respect to your superiors!
+え～？わたしとせんせーの仲じゃない♪\nそれにちゃんと授業には出席してるし、テストだって赤点ではないでしょ～？,Huh? I am showing respect. It's not like I'm acting like we're dating or anything!♪ Besides; I show up to my classes; and I don't fail my tests or anything; right?
+そう。こいつのずる賢いところは<color=#BD00FF>『ギリギリセーフ』</color>を保っていることだ。\n出席日数も少なく成績も悪いが、それも<color=#BD00FF>『ギリギリセーフ』</color>なのだ。\nだから他の先生方もあまり強く言えていないように見える。,That's right. The most cunning thing about Cammy is that she maintained a "bare minimum" standing. She has poor attendance days and grades; but she does just enough to fly under the radar. That's probably why none of the other teachers have made much of a fuss up until now.
+（やっぱりこいつ、完全に大人をナメてるな...）,(This girl really has no respect for adults...)
+しかし奇しくも、俺が昔から抱く<color=#BD00FF>『問題児』</color>のイメージに一番近かった。\nそう思うと、こいつの素行が悪いほど、『教育』のし甲斐を感じた。,The irony was; she actually matched the image of the "problem child" I had always had in my head; almost to a tee. Thinking that; the worse her behavior got; the more I felt it was worth "mentoring" her.
+今日はちょっと話がある。\n普段のお前の態度について、一回ちゃんと言っておきたくてな。,I have something I want to talk to you about today. I want to have a proper discussion about your lacks attitude.
+えぇ...面倒だから帰っていい？\nわたしこれから用事あって...あ、ちょっと！引っ張らないでよっ！,Ugh... That sounds like a hassle. Can't I just go home? I actually have plans; and... Hey; w-wait a minute! Quit pulling!
+生徒指導室,Student Guidance Room
+『生徒指導室』\nそこは、他の教室と違って、防音性に優れた設計となっており、\n<color=#BD00FF>一度入った生徒は二度と悪さをしなくなる...</color>,The Student Guidance Room. Unlike other classrooms; it was designed with incredible soundproofing; and once a student enters; they never misbehave again...
+...というようなウワサはなく、\n実態は単に先生と生徒が落ち着いて話せる部屋、くらいの認識だ。\n防音性が良くて静かなのも、話がしやすいポイントである。,...Those are the rumors at least. In reality; it's just a room where teachers and students can speak calmly; one on one. The quiet space provided by the soundproofing makes it easier to talk
+いたた...なんなのよもう...って、ここは...,Ouch... What the heck...? Wait; this is... Oh; it's the student guidance room.
+おう、生徒指導室だ。\nここなら落ち着いて話せると思ってな。,Right. I thought we could talk calmly here.
+ここで？ふぅん...♪,In here? Hmm...♪
+少しくらいひるんで欲しかったが、平然とした様子のキャミー。\nまぁ、こいつは<color=#FA91FF>結構頻繁にこの部屋で指導を受けている</color>ようだから、\n最早慣れてしまったんだろうが。,I was hopping to have rattled her at least a little; but Cammy remained unfazed. It actually seems like this girl's been getting lectures in this room rather frequently; so she's probably already gotten used to it.
+俺もキャミーが他の先生とこの部屋を使っているのを見かけたが、\n<color=#FA91FF>先生の方がぐったりした顔をしていた。</color>\nそれだけ、こいつは手強いのだろう。,I actually saw Cammy getting taken into this room by another teacher; and that teacher looked totally exhausted afterwards. I also saw Cammy using this room with another teacher; but the teacher looked completely exhausted. That just shows how tough she is to crack.
+じゃあ話だけど、お前は普段から...,Now; as I was saying; as a student; Cammy; you...
+あ、ちょっと待って。\n<color=#FA91FF>その前に準備</color>しないと♪,Ah; hold up. I need to get ready first~♪
+準備...？椅子の用意とかか？\nこいつなりに、俺の話を聞こうとしているのか。\n確かに立ったままじゃ落ち着けないし、意外とちゃんとして...,Get ready...? Does she need to grab a chair or something? Is she actually trying to listen to me; in her own way? I guess I can't really get comfortable standing; either; so it'd make sense if...
+はい、おまたせ❤,Okay; sorry for the wait~❤
+っ！？な、な...！？,Huh?! ? W-what are you...!?
+そこには、制服の前をめくりあげたキャミーがいた。\nどうやら下着はつけていないようで、かろうじて乳首だけは隠しているが...,Cammy had come back; lifting up the front of her uniform. She wasn't wearing any underwear; either; a pair of heart-shaped pasties barely covering her nipples...
+ば、ばかっ！なんて格好を...！,Y-you idiot! What kind of outfit is that...!
+あっは❤いい反応じゃない♪\nもしかしてセンセ、おっぱい見るの初めてだったりするのかしら？,Ahaha~❤ That's a really good reaction~♪ Could it be... Hey; Teach; is this your first time seeing a girl's breasts?
+くぅっ...,Ugh...
+図星だった。\n俺はこれまで、女性と交際した経験がない。\nだから女子校赴任が不安だったんだが、よりにもよってこいつに...,She hit the nail on the head. I'd never had a romantic relationship with a woman before. It was one of the reasons I was anxious about being assigned to an all-girls school. But of all people; for Cammy to...
+黙ってるってことはぁ、そうなのね♪\nへぇ～♪<color=#FA91FF><size=20>童貞</size></color>のクセにわたしにエラそうにしてたんだ～？,Uh oh; guess I'll take your silence as a yes~♪ Seriously? You had the nerve to act all high and mighty toward me; and you're actually a virgin?
+ど、<color=#FA91FF>童貞</color>なのは関係ないだろっ！\n決まりを守らないのはお前の方で...,Wha... Being a virgin has nothing to do with this! It wouldn't matter if I was one or not! You’re the one breaking the rules...
+ん～？わたしの方が、なんだって～？,Hmm? What do you mean; "I'm the one..."?
+いや、その...<color=#FA91FF>///,No; um; I...
+なんで離れてくのよ？\nもっと近くで話しましょうよ❤,Hey; why are you running away? Let's just talk; nice and close; okay? ❤
+キャミーが近づいてくる。\nどうみてもからかわれているが、\n胸を露出した女の子に迫られ、反射的に後ずさりしてしまう。,Cammy was getting closer. It was obvious she was teasing me; but when a girl with her chest out starts walking over to me; I instinctively step back.
+いったん、はなれて...！\nまずその...前を、隠して...<color=#FA91FF>///,J-just back up for a minute...! First; um... First; fix your shirt; and then we'll...
+え～♪わたしぃ、この方が話しやすいんだけど～？\nセンセーだって、わたしのおっぱい見てるじゃない❤,Huh?♪ But it's so much easier talking like this. Is that a problem? Teach; are you staring at my breasts? ❤
+っ！？み、みてないっ！\nヘンなこと言うな！,Huh!? I-I wasn't looking! Don't say weird things!
+見たいわけじゃない。\nだが、無意識に視線が吸い寄せられてしまうのも事実だった。,It wasn't like I wanted to look. Still; it was also true that my gaze was unconsciously drawn to them.
+とにかく、シャツを元に......あっ,Anyway; about your shirt... Oh..
+背中にコツンと、何かが当たる。\nそれは、この部屋の壁だった。\n知らず知らずのうちに、俺は壁まで追い詰められていた。,Suddenly; I felt my back bump against something. It was a wall. Without realizing; I'd let myself be driven into a corner.
+あはっ❤今気づいたの～？\n逃げ場なくなっちゃったわね？センセー❤,Ahaha~❤ Did you just notice? Looks like there's no escape now; huh? Teacher~❤
+キャミーが、おっぱいがどんどん近づいてくる。\nしかし退路を失った俺になす術はなく...,Cammy's breasts continued to get closer and closer. However; with no way to retreat; I was left totally helpless...
+はい、つかまえた❤,Gotcha!❤
+ふあぁっ！？❤<color=#FA91FF>///,Huh!? ❤
+キャミーのおっぱいが、俺のお腹にぎゅ～っと押し付けられる。\n信じられない柔らかさに、全身の力が抜ける。,Cammy's breasts pressed gently against my stomach. Their incredible softness washed over me; and I could feel all the strength leaving my body.
+あはっ♪何よ今の声～？\nただのハグに過剰反応しすぎでしょ❤,Aha~♪ What's with that weird noise? You're overreacting. It's just a hug~❤
+ただのハグ...というには、密着感が強すぎた。\nほぼむき出しのおっぱいと俺の間には、薄いシャツだけしかない。\nほとんど生の感触が、俺の腹部を包み込む。,It was too intimate to write off as a hug. My thin shirt was the only thing between me and her almost-bare breasts. I could feel the heat of her exposed skin as it enveloped my abdomen..
+やめぇっ...❤はなれろぉ...❤,Stop...❤ Let go...❤
+全身が、その気持ちよすぎるおっぱいに屈服しようとしていた。\n口の中も脱力し、最早まともに喋ることさえ困難だった。,My whole body was about to succumb to those incredibly pleasurable breasts. My mouth was also going limp; and it was becoming increasingly difficult to speak properly.
+はなれろとか言ってぇ、全然抵抗しないじゃない♪\nほぉら♪おっぱいむぎゅ～❤,You tell me to get away; but you're not resisting at all~♪ Here I go!♪ Boob squeeze~❤
+ひゃうぅう❤,Ha; ahh!❤
+いつもの生意気な表情を見せるキャミー。\nもちろん、俺も抵抗しようとはしている。\nだがおっぱいが押し付けられる度に、全身の力が抜けてしまう。,Cammy looks at me with her usual; cheeky expression. Of course; I was trying to resist; but every time she pressed her breasts against me; all my strength drained away.
+あっ❤あっ❤ひゃめへぇええ❤,Ah!❤ Ah!❤ Oooohh...❤
+あっは♪おっぱいに全然かてまちぇんね～❤\nこのままこれ続けてたらぁ、どうなっちゃうのかしら～？くすくす♪,Aha!♪ You can't get enough of my breasts; huh?❤ Hey; if I keep this up; what do you think'll happen? *Giggle*♪
+今されているのは、腹部におっぱいを押し付けられることだけ。\n股間への刺激はないし、キャミーはともかく俺は一切服を脱いでいない。,All Cammy was doing was pressing her breasts against my abdomen. There was no stimulation to the groin; and while she was mostly topless; I hadn't taken off any of my clothes at all.
+だが今、俺は確実に『<color=#FA91FF>絶頂</color>』に近づいていた。\n股間はズボンの中で限界まで屹立し、喘ぎ声も抑えられない。\nでも、こんなところで、こんなやつにイかされるなんて...！,Despite all that; I was definitely approaching 'climax'. I could feel it getting closer and closer. My erection was at its limit; pressing against my pants; and I couldn't suppress my moans. But; to be made to finish in a place like this; by someone like her...!
+やらぁあ❤らめぇええ❤やめへぇええ❤,N... No!❤ S-stop!❤ Stop it!❤
+んふふ♪イキそうなんだ～？\n生徒にハグされてるだけで～？なっさけな～い❤,Mfufu~♪ You're about to cum; aren't you? All from just getting hugged by a student... So pathetic~❤
+あぁん❤やめっ❤あはぁあん❤,Aah!❤ Stop it!❤ Ahh!❤
+あはっ♪マジでもうイキそうじゃない❤\nそれじゃあ......❤,Ahaha~♪ You're actually about to cum!❤ In that case...❤
+はい、おしまい❤,Okay; I'll stop~❤
+あっ...,Ah...
+イかされると思った直後、キャミーが俺から離れた。\n既に全身から力が抜けていた俺は、その場に座り込んでしまった。,Just as I thought I was going to cum; Cammy pulled away. Having already lost all my strength; I collapsed to the ground.
+ふふ♪いい顔になったじゃない♪セ・ン・セ❤,Fufu~♪ You're making such a cute face~♪ Tea-cher~❤
+くぅ...<color=#FA91FF>///,Ngh...
+完全に弄ばれている。\nまさか、女の子のおっぱいがここまで気持ちいいとは思いもしなかった。,I'm completely being toyed with. I never imagined that a girl's breasts could feel this good.
+（このままじゃダメだ...！何とかしない...と.......）,(It can't end like this...! I have to do something... Somehow.......)
+んっふふ～♪やっとセンセのお顔が近くに来たわね❤,Mmfufu~♪ Finally; teach and I are nice and close...❤
+俺が座り込んだことで...キャミーのおっぱいと目線が合う。\nこれは、まずい...！,Since I was slumped on the ground... My face was level with Cammy's breasts. This is bad...!
+じゃあ、続きいくから❤耐えられるかしら～？,Well then; let's continue~❤ I wonder... Think you can handle this?
+や、やめ...,S-stop...
+んふぅうううう❤,Mmmph!❤
+「待つわけないじゃない♪」と言わんばかりに、\n俺の頭は勢いよくキャミーのおっぱいの中へと収められた。,As if to say; "there's no way I'm waiting!♪;" my head was forcefully plunged into Cammy's chest.
+先ほど服越しに、腹部に少し押し付けられただけで絶頂しかけた感触。\nそれを、寸止め状態で、顔全体に生の状態で包まれて...,Just a moment ago; I'd almost reached climax earlier just from having her breasts pressed against my stomach through my shirt. Now; being stopped on the edge; my entire face was covered by her breasts; exposed and unprotected...
+こんなの、こんなの...\nガマンなんて、できるわけがなかった❤❤❤,This... This... There was no way I could hold back...
+んっ❤❤んっ❤❤んっふぅうううう❤❤❤,Mmm!❤❤ Mmph!❤❤ Mmm; mph; ahhhhhh...❤❤❤
+あはっ❤瞬殺～❤せんせーのクセに情けないわね♪,Ahaha!❤ Instant defeat~ ❤ For a teacher; you're pretty pathetic; huh?♪
+射精させられた。\n今から説教しようとしていた、自分の生徒に。\n直接、股間に触れられてもいないのに...！,And just like that; I was forced to ejaculate by the student I was about to lecture. Even though they didn't even touch my crotch directly...!
+ねぇセンセー？わたしのおっぱい気持ちよかったかしら？,Hey; Teach? Did my breasts feel good?
+うぅ...<color=#FA91FF>///,Ugh...
+絶頂後の喪失感の中、俺は自分が情けなくて仕方がなかった。\n子ども相手に好き放題されて、そんなの、教師として...！,In the midst of the post-climax sense of loss; I couldn't help but feel pathetic. As a teacher; letting a student treat me however they wanted...!
+それじゃ、もう一回いくわね？,Alrighty then! Let's do it one more time; okay?
+っ...！ま、まっ...,Huh...! Mmm...! Mmmph!❤
+んむぅううううう❤,Mmmmmph!
+再び、俺の頭はキャミーのおっぱいへ埋められた。,Cammy buried my head in her breasts again.
+んっ❤んっ❤んっ❤,Mmm!❤ Mmph❤ Mmmmmmph!❤
+教師だなんだと考えていた思考が、一瞬でピンク色に染まる。\n射精直後にもかかわらず、全身がビクンビクンと反応する。,All my worries about being a teacher suddenly fade into pink. Despite having just ejaculated; my whole body started to twitch.
+（なんで、こんなにぃ...くぅううう❤）,(Why am I... so... Ughhh❤)
+通常、一度射精したらしばらくは性的に興奮しづらくなる。\nだが今の俺は、先ほどと同等、いやそれ以上に興奮させられていた。,Usually; once you ejaculate; it becomes difficult to get sexually aroused for a while. But right now; I was just as aroused as before; if not more.
+俺は別に拘束されているわけでもない。\nおっぱいの中で喘いでいるだけじゃなく、相手を突き飛ばすなり、\nいくらでも抵抗はできるはずだ。,It's not like I'm being restrained or anything. She doesn't have me pinned while I'm just gasping in her breasts; I should be able to resist. I should be able to push her away or something.
+だが、俺は体を動かせなかった。\n一度気持ちよさを覚えさせられた俺の体は、\nキャミーのおっぱいに屈服してしまっていた。,However; I couldn't move a muscle. Once my body had experienced pleasure; it had totally succumbed to Cammy's breasts.
+んっ❤んっ❤んっ❤,Mmm!❤ Mph...❤ Mmmmm...❤
+あはは♪またビクビクしてきたわね❤\nもう限界なの？せんせーったら、ホントにザコなのね❤,Ahaha~♪ You're getting all nervous again; aren't you? ❤ Are you already at your limit? Teacher... You're really pathetic; aren't you? ❤
+キャミーの言う通り、俺は既に絶頂寸前だった。\nだが、<color=#FA91FF>これ以上イかされるのは危険</color>だと本能的に感じる。\n何としても、ここは耐えて...,Just like Cammy said; I was already on the verge of another climax. However; I instinctively feel that being pushed over the edge any further is dangerous. No matter what; I have to endure; here and now...
+じゃ、「命令」してあげるわね❤,Well then; I'll "order" you to do it~❤
+「<b><i>射精しなさい、マゾ犬せんせ❤</i></b>」,Come on; you masochistic dog of a teacher! Come for me~❤
+んっ！？❤んっ❤んむぅう❤んぅううう❤❤❤,Mmm!? ❤Ngh...❤Nnngh!❤ Mmmph!❤❤❤
+キャミーに「命令」された瞬間、必死に快感に耐えていた俺の体は、\nあっけなく俺の制御を離れ、当然のように絶頂を迎えた。,The moment Cammy "ordered" me to; my body—which had been desperately enduring the pleasure—suddenly slipped from my control and—as if it were only natural—reached its climax.
+いい子ね♪ほら、「<i><b>もっと射精しなさい</b></i>」❤,Good boy~♪ Come on; keep going!❤
+んんん❤❤んむぅううう❤❤❤,Mmm!❤❤ Mmmph!❤❤❤
+もっとよ♪「<i><b>射精しろ</b></i>」❤,More~♪ Cum more~❤
+足りないわ♪「<i><b><size=20>全部ぶちまけなさい、マゾ犬</size></b></i>」❤,I'm not satisfied yet~♪ Spill everything for me; you masochistic dog!❤
+ん...❤❤んんぅ...❤❤❤,Mmm...❤❤ Mmm...❤❤❤
+俺の体は、完全にキャミーの言いなりだった。\n「命令」の度に、俺の股間からは大量の精液が発射された。\n耐えがたいほどの快感を伴いながら...,My body was completely at Cammy's mercy. Every time I received a "command;" a large amount of semen would spurt from my erection; accompanied by an unbearable pleasure...
+いっぱい出したわね、マゾ犬せんせー❤,You came a lot; Mr. Masochistic Dog~❤
+はぁ...っ❤はぁ...っ❤,Haa...❤ Haa...❤
+「命令」どおり全てを出し切った俺の体は、もう腕を持ち上げることさえできないほど疲弊していた。教え子のおっぱいに包まれ、イかされ、体力も魔力も根こそぎ吸い尽くされてしまったのだ。,My body—having given everything it had; just as it was "ordered"—was left so exhausted I couldn't even lift my arms. I had been brought to climax wrapped in my student's breasts; and my physical and magical energy had been completely drained.
+そんなにおっぱい見つめちゃって❤まだおっぱい足りないのかしら？\n淫乱なワンちゃんね❤,Staring at my breasts like that...❤ Are you still not satisfied? You naughty little puppy~❤
+ほら、おっぱい欲しいなら、自分から来なさい❤,Here; if you want my breasts that bad; come and get them yourself~❤
+っ...！,Huh...!
+その言葉で、動かなかったはずの俺の体は、むくりと起き上がる。\n待て、待ってくれ...！,At those words; my body—which shouldn't be able to move—suddenly sat up. W-wait a minute...!
+先ほどまでは、あくまで「襲われる」構図だった。\n大人の男として情けない姿ではあったが、それでもまだ、\n被害者としての立場でいられる余地はあった。,Until now; this entire situation was me being attacked. As a grown man it was a pathetic sight; but even so; there was still room to remain in the position of a victim.
+だが、これは違う。\n<color=#FA91FF>自分から教え子のおっぱいに顔を埋める行為</color>は、最早言い逃れできない。\nしかもそれを、相手の命令で行うなど、そんなの...！,But this is different. Someone burying their face in a student's breasts can't get excused like that. What's more; doing it at the other person's command; that's just...!
+よくできたわね、ワンちゃんせんせ❤,Good job; Mr. Doggy~❤
+んっ❤...んむぅう...❤,Mmm...❤ Mphh...❤
+「命令」どおり、俺はキャミーのおっぱいに顔を突っ込んでしまった。\n頭では必死に抵抗したものの、結局、ほとんど抗うことはできなかった。,Just like I was "ordered;" I buried my face in Cammy's breasts. In my mind; I desperately tried to resist; but in the end; I could hardly fight back at all.
+そして、その思考力も、おっぱいの感触に全て奪われる。\n自分から甘えるように顔を動かし、快感を貪る。,And then; every last thought I had was completely sapped away by the sensation of the breasts. I started moving my face; as if trying to indulge in my own desires; reveling in the pleasure.
+それじゃあまた...❤\n「<i><b>射精しなさい</b></i>」❤,Now; again...❤ Cum for me!❤
+先ほど一滴もでないほど出し尽くしたはずの俺の股間は、\n当然のように大量射精を行う。\nもはや自分の体に何が起こっているのか、理解さえできなかった。,My crotch; which I thought had been completely drained to the point where there wasn't a single drop left; offered Cammy a massive ejaculation effortlessly. I could no longer even understand what was happening to my body.
+ふふ♪調教完了、かしら❤,Ufufu~♪ And with that; I think you're training's complete~❤
+俺の絶頂を確認して、立ち上がるキャミー。\nそして俺は、自然とその場で犬の「おすわり」をし、\n次の「命令」を待っていた。,After double-checking that I'd finished; Cammy stood up. And then; as if it was the most natural thing to do; I sat up on the spot; like a dog waiting for his next "command."
+ところで、なんで犬が服を着てるのかしら？\n「<i><b>今すぐ服を全部脱ぎなさい</b></i>」♪,By the way; why is a dog wearing clothes? Take them all off; right now~♪
+わんっ❤,Woof!❤
+「命令」されるだけで、全身に快感が走る。\nそして、それに従うと更なる快感が得られる...\n俺はその快感に、完全に虜になっていた。,Even just being "ordered" sends pleasure coursing through my entire body. And when I obey; I experience even more pleasure... I was completely captivated by the way following those "orders" made me feel.
+うふふ♪すっかり言いなりじゃない♪\nほら、わたしの犬になれたことを感謝しながら、「<i><b>そこでオナニーしなさい</b></i>」❤,Ufufufu~♪ You're totally obedient now~♪ Now; be grateful you got to become my dog and start masturbating right where you are!❤
+わんっ❤,Woof!❤
+言われるがまま全裸になった俺は、「<color=#FA91FF>ご主人様</color>」にオナニーを披露する❤\n命令を聞くだけで気持ちいいのに、オナニーまでさせてもらえるなんて❤\n俺の頭は「<color=#FA91FF>ご主人様</color>」への感謝で満ち溢れていた❤,Just as I was told; I stripped completely naked and started masturbating for my "Master."❤ Just following orders feels good; but being allowed to masturbate as well was amazing.❤ My mind was overflowing with gratitude for "Master."
+ところでせんせー？\nわたしに何か話があるんじゃなかったかしら～？,By the way; Teach? Wasn't there something you wanted to discuss?
+はなし...？\n何かあった気がするが、オナニーの快感で思い出せない。,Discuss...? She was right. I could vaguely feel like there was something important; but the pleasure I felt masturbating made it hard to think.
+あ♪もしかしてぇ、わたしの<color=#FA91FF>マゾ犬奴隷</color>になりたいってことだったのかしら？\nだったら早く言えばよかったのに❤くすくす♪,Oh!♪ Did you maybe want to become my masochistic dog slave? If that's the case; you should have said so sooner~❤ *Giggle*♪
+「<color=#FA91FF>ご主人様</color>」のマゾ犬奴隷❤❤❤\nそのステキすぎる言葉に、許可もなく絶頂しそうになる❤,The masochistic dog slave of "Master!"❤❤ ❤ Hearing those incredibly wonderful words; I felt like I was about to climax; even without permission.❤
+そうですぅ❤<color=#FA91FF>ご主人様</color>の<color=#FA91FF>マゾ犬奴隷</color>になりたいですぅう❤\nくぅうううん❤❤❤,That's right!❤ I want to become your masochistic dog slave; Master!❤ Please!❤❤❤
+あはっ♪もう自分の立場が理解できてるみたいね♪\nいいわ♪ていうかこの学校の教師で<color=#FA91FF>マゾ犬</color>になってなかったの、あんただけだし♪\nこれで全教師陥落ね❤,Ahaha~♪ Looks like you already understand your place~♪ Alright!♪ By the way; you were the only teacher at this school who wasn't already a masochistic dog~♪ With you; all the teachers have totally fallen~❤
+すごい❤<color=#FA91FF>ご主人様</color>は、もうほとんど学校を支配してたんだ❤\n俺なんかが逆らっていい相手じゃかったんだ❤,Amazing!❤ Master had already almost taken control of the school!❤ I was no match against her.❤
+それじゃ、マゾ犬せんせに命令よ♪\n「<i><b><size=20>気絶するまで射精しなさい</size></b></i>」❤,Well then; here's an order for the masochistic dog teacher~♪ Cum until you pass out!❤
+わ、わん❤わん❤わん❤,Woof; woof; woof!❤
+それじゃ、わたしは帰るから♪\n後始末よろしくね、マゾ犬❤,Well then; I'm going home~♪ Clean up after me; okay? You masochistic dog~❤
+オナニーする俺を置いて、部屋を出る<color=#FA91FF>ご主人様</color>。\n命令を守らなきゃ❤いっぱいシコシコして、いっぱい射精しなきゃ❤,My master left the room; leaving me behind to masturbate. I have to follow her orders!❤ I have to keep jerking off and cum a lot!❤
+その後、俺は命令どおりに射精しつづけ、意識を失った。\nしばらくして目覚めた俺は、周囲に飛び散った自分の精液を片付け、\nこれからの新生活に胸を躍らせながら、帰宅した────,After that; I continued to ejaculate as ordered; and eventually lost consciousness. After a while; I woke up; cleaned up all the semen I had splattered around the room; and returned home with my heart racing at the thought of my new life ahead
+その後...,After that...
+あっ♪マゾ犬じゃん❤おはよ～♪,Ah♪ There's my masochistic dog.❤ Good morning~♪
+わん❤,Woof!❤
+返事できてえらいね～♪あっはは♪,You replied so well!♪ Ahaha~♪
+あれから...学校の様子は一変した。,Since that day... the atmosphere at school had completely changed.
+<color=#FA91FF>学校の教師全員がマゾ犬になった</color>ことで、\n<color=#FA91FF>ご主人様</color>は俺たちが調教済みであることを公表した。\nそして、教師達はキャミー様だけでなく<color=#FA91FF>全生徒のマゾ犬奴隷</color>となった。,All the teachers had become submissive dogs; and Master announced to the rest of the school that we had been trained. After that; the teachers became masochistic dog slaves not only for Master Cammy; but the rest of the students as well.
+あはっ♪命令されて勃起してる～❤,Ahaha!♪ You're getting excited just being ordered around~❤
+その結果、校内の教師は服を着ることは禁じられた。\n返事は全て「わん❤」で統一され、\n常に四つん這いで生活するように命じられている。,As a result; the teachers at the school were forbidden from wearing clothes. We were told to only answer with "woof❤"; and were ordered to live on all fours at all times.
+ほら、オナニーしてもいいよ？<color=#FA91FF><i><b>マ・ゾ・い・ぬ❤</b></i>,Go on; you can masturbate if you want; okay? You ma-so-chist~❤
+わん❤,Woof!❤
+つい先日まで教師として、生徒を指導する立場であったはずの俺は、\n教え子の命令で、恥ずかしげもなくオナニーを披露する。,Until now; I was meant to be a teacher; guiding my students. But now; I'm left to shamelessly stroke myself at the order of my pupil.
+いけないことだと分かっているのに...\nいや、だからこそ、快感が強くなる❤\nマゾ犬にとって、恥ずかしいことは、それだけ気持ちいいことなのだ❤,I know it's wrong; but... No; that's exactly why it feels so good.❤ For a masochistic dog like me; the more embarrassing it is; the better it feels.❤
+あら？今日もお盛んね、マゾ犬❤,Oh? You're lively today; too! My masochistic dog~❤
+わん❤わん❤,Woof!❤ Woof!❤
+<color=#FA91FF>ご主人様</color>だ❤❤❤\nいや、今は全生徒が<color=#FA91FF>ご主人様</color>だけど、それでもやっぱり、\nキャミー<color=#FA91FF>ご主人様</color>にはマゾ犬に調教していただいた恩があって、\nどうしても特別に感じてしまう❤,Master!❤❤❤ Even though all the students are Master; I can't help but feel extra strongly toward Master Cammy. She was the one who trained me as a masochistic dog!❤
+あははっ♪めっちゃ興奮してんじゃん❤,Ahaha~♪ You're super excited; aren't you? ❤
+ねぇキャミー、またこいつのマゾ芸みせてよ～♪,Hey Cammy! Show us this guy's masochistic act again~♪
+え～？別に特別なこといらないし、みんなもできるわよ？\nそれじゃ、どうしようかしら...,Huh? It's not like it's anything special. Everyone can do it; right? Hmm; what should I do...
+決めた♪\nマゾ犬❤「<i><b>天井に届くくらいの勢いで、無様に射精しなさい</b></i>」❤,Oh; I know~♪ Masochistic dog!❤ Cum so hard that it pathetically reaches the ceiling!❤
+わん❤,Woof!❤
+あっははは♪マジで届いたんだけどー♪,Ahahaha~♪ It actually made it!♪
+うける～w じゃ、「<i><b>天井に付いた精液、自分でなめとれ</b></i>」❤,Hilarious! Alright; now lick your own jizz off the ceiling!❤
+わん❤,Woof!❤
+あっはは♪舌つきだしてぴょんぴょん跳ねてる♪\n届くわけないじゃない♪ホント、バカなマゾ犬ね❤,Ahaha~♪ He's sticking his out my tongue and hopping around!♪ There's no way you can reach!♪ You really are a silly doggy; aren't you?❤
+命令は絶対だ❤\n俺はちんちんや金玉を揺らしながら、天井に向かって舌を伸ばす❤\nこんなの絶対届かない❤\nでも、<color=#FA91FF>ご主人様</color>が笑ってる❤うれしい❤,Orders are absolute.❤ I privates shake and bounce as I stretch my tongue toward the ceiling.❤ I'll definitely never reach.❤ But Master is smiling!❤ And that makes me happy.❤
+俺は、この学校の教師をしている。,I am a teacher at this school.
+いろんな不安はあったが、今は「<color=#FA91FF>ご主人様</color>」達に遊ばれて、\nからかわれて、イジめられて、笑われて、射精させられて...\n\nとっても気持ちいい学校生活を送っています❤,I was worried at first; but now I'm being played with; teased; bullied; laughed at; and made to ejaculate by my "masters"... and I'm having a really great time at this school!❤...
+HAPPY END...?,Good Ending...?
