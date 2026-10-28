@@ -1,0 +1,26 @@
+default
+FULLBET,FULLBET
+LPを1000支払うことで発動できる。自分フィールド上に「{%%40226}」が存在しない場合デッキから「{%%40226}」を手札に加え、BETカードを1枚サーチする。そうでなければ、コイントスを3回する。表の回数だけ以下の効果を発動する。\n表が1回：1枚ドローし、自分のLPを800回復する。\n表が2回：デッキからBETカードをサーチした後、2枚ドローし、自分のLPを2000回復する。\n表が3回：3枚ドローし、自分のLPを3000回復する。さらに手札からレベル4以下のバニーモンスターを特殊召喚する。\nすべて裏だった場合、自分の全モンスターを破壊し、墓地のバニーモンスターが3枚になるまでデッキからランダムにバニーモンスターを墓地に置く。さらに、自分のLPを半分にする。その後……する。,To activate this card; pay 1000 LP. If there is currently no [{%%40226}] on your field; add one [{%%40226}] from your deck to your hand and search for one BET card. Otherwise; flip a coin three times; and activate the following effect according to the number of heads flipped.\nOne: Draw 1 card and recover 800 LP.\nTwo: After searching for a BET card from the deck; draw 2 cards and recover 2000 LP Three:\nDraw 3 cards and recover 3000 LP. Additionally; special summon a level 4 or lower Bunny monster from your hand to the field.\nIf no heads are flipped; destroy all of your monsters; and then put Bunny monsters from your deck into the graveyard at random until there are 3 Bunny monsters in the graveyard. Furthermore; halve your own LP. After that...
+HIT!,HIT!
+カードを1枚ドローします。,I'll draw one card.
+DOUBLE HIT!!,DOUBLE HIT!!
+BETカードをサーチします。,I'll search for a BET card...
+カードを2枚ドローします。,And draw two cards.
+ALL HIT!!! FEVER!!!,ALL HIT!!! FEVER!!!
+カードを3枚ドローします。,I'll draw 3 cards...
+手札からモンスターを特殊召喚します！,And special summon a monster from my hand!
+JACK POT♪記念にわたしからドリンクサービスよ❤,JACKPOT~♪ As a little memento; I'll treat you to a drink!❤
+え？当たったのはそっち？関係ないわ♪場を盛り上げるのがバニーガールの仕事なんだから❤,Huh? You're not the one that won? So what?♪ It's a bunny girl's job to liven up the place; after all~❤
+ほら、こっち向いててね❤\nんっ・・・,Come on; look over here.❤ Mmm...
+んー❤,Mmm...❤
+ぷはぁっ・・・どお？口移しで飲ませてもらったお酒の味は？キスの感触と相まって頭ふわふわして最高でしょ❤,Phew... What'd you think of that? How'd the liquor from my mouth taste? I bet it tastes even better with my kiss making your head all fuzzy; huh?❤
+ゲームはこれからよ❤まだまだ楽しみましょ❤,But the game's just begun!❤ So let's keep having fun; alright?❤
+大当たりー♪お客さんもがんばりましょ❤わたしからハグのサービスでーす❤,Jackpot~♪ I'll do my best for our customer; too.❤ How about one complimentary hug?❤
+わたし背が小さいのでハグするとおっぱいが腰・・・おちんちんのあたりに当たっちゃうんです❤こんなふうに❤,Since I'm so short; when I hug you like this; my breasts press against your waist... and rub against your crotch~❤ See?❤
+今回のサービスはここまでです❤おちんちんイライラしちゃいましたか？ごめんなさーい❤,But that's the end of my service.❤ Awh; did your little buddy get frustrated? Sorryyy~❤
+お客さんがお望みでしたらこのあと、たっぷりサービスしてあげますよ❤,If the customer wants; I can give you plenty of service later~❤
+痛った～。3回コイントスして全部外すなんて…もうライフ残ってないわよ…,Ouch. Losing all three coin tosses... I don't have any lives left...
+JET BLACK FEVER…,JET BLACK FEVER...
+"You" will be ruined.\n（"あなたが"破滅する）,"You will be ruined."
+なーんて、ウ・ソ❤,Just kidding!❤
+覚悟しなさい❤,Get ready~❤

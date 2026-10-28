@@ -1,0 +1,7 @@
+default
+財富か焦失か賭爆の決断,ImperfectBET
+LPを2000支払うことで発動できる。コイントスを3回する。表の回数だけ以下の効果を発動する（効果は重複する）。\n表が1回以上：1枚ドローし、全モンスターに200ダメージを与え、自分のLPを700回復する。\n表が2回以上：デッキから魔法カードをランダムにサーチし、相手の全モンスターに500のダメージを与え、自分のLPを800回復する。\n表が3回：相手の全モンスターに1500ダメージを与え、デッキからレベル6以上のモンスターを特殊召喚する。\nすべて裏だった場合、自分の全モンスターに800ダメージを与え、自分はHPを半分にする。,Activate this card by paying 2000 LP. Flip a coin 3 times. Activate the following effects equal to the  number of heads (effects stack).\nOne: Draw 1 card; deal 200 damage to all monsters; and recover 700 LP. \nTwo: Search your deck for a random Spell Card; deal 500 damage to all your opponent’s monsters; and recover 800 LP.\nThree: Deal 1500 damage to all your opponent’s monsters; and Special Summon a Level 6 or higher monster from your deck.\nIf all coins land on tails; deal 800 damage to all your monsters; and halve your HP.
+HIT!,HIT!
+DOUBLE HIT!!,DOUBLE HIT!!
+ALL HIT!!! FEVER!!!,ALL HIT!!! FEVER!!!
+デッキからモンスターを選んで特殊召喚します！,Choose a monster from your deck and Special Summon it!
