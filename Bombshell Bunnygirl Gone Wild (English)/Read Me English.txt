@@ -1,0 +1,91 @@
+**Huge Breasts Bunny Enhancement MOD ver.2.2 (Updated 2024.5.3)**
+
+**About Installing this MOD**
+
+※ Be sure to save the retail version's 10051 and 70017 before installing.
+※ Those who modified the files released in March should also make their own backups.
+※ Contains personal interpretations of characters. Please understand.
+
+1-1.
+Added external card reference section and post-defeat events for street battles to Huge Breasts Bunny (10051), with additions to begging, masturbation, and post-defeat events.
+Also integrates restraint attack portions from Environment Creature's MOD and VIP guest processing from MelMamo's MelMOD.
+
+1-2. (ver2. update)
+Added branches to begging and masturbation for Loli Huge Breasts Bunny (10052)
+
+1-3. (ver2. update)
+Added branches to begging and masturbation for Drunk Bunny (10051)
+
+1-4.
+Added branches to begging and masturbation for Cammy (70017) (ver2. revision: removed original card dialogue)
+
+###Installation Method###
+
+Copy the CSV and Picture files to the folder containing "SuccubusDuel.exe" and overwrite.
+
+### Additional Elements from this MOD###
+
+Primarily modifications centered on Huge Breasts Bunny. Cammy battles are also enhanced as a bonus.
+
+ver.2.2 update section
+Added ability to choose between ver.1 deck and ver.2 high difficulty deck for quest battles.
+Some effects stopped functioning due to the 5/3 main game update. Internal data is preserved, so they'll function after the second half's release.
+Instead, Huge Breasts Bunny's effect [2] coin toss has "become usable."
+
+ver.2 update section
+Moved street battles back to retail version and relocated to quests.
+Moved to quests considering those creating and enjoying MODs personally.
+"MOD: Cammy Battle_Huge Breasts Bunny Berserk Deck" added to quests (red flag). Play from there.
+
+2-1-A. "Casino's Secret Fever" DcajinoTIME_60051
+Cammy uses the secretly hidden card "Casino's Secret Fever."
+Activation condition is banishing 3 Bunny monsters from the graveyard. (On hard difficulty, activation condition becomes 2 banished.)
+This card makes the Huge Breasts Bunny area vicious, increasing interference elements.
+Also has special victory condition. For those wanting to see the special victory quickly, wait 5 seconds with the end-of-turn restraint before escaping.
+Once activated, short decisive battles become mandatory.
+Some parameters adjusted in ver.2.
+
+2-1-B. "FULLBET" RcnMOD_FULLBET (Added in ver.2)
+Heavily modified BET (40228). Changed to toss coins 3 times, making it easier to accumulate Gambling Casino counts.
+Also strengthened router role for rapidly cycling through deck, boosting deck's deployment power.
+Frankly, it's a broken card. When deployed it becomes troublesome, so just pray they all land tails ().
+
+2-1-C. "Wealth or Ruin: Explosive Gamble's Decision" RcnMOD_ImperfectBET (Added in ver.2)
+Victory reward for MOD battle. Win once and get 3 copies.
+Simply put, it's a card that tosses coins and burns.
+The card name including ID—can you tell the naming convention reference?
+
+2-2. "Casino VIP Special Card" CajinoVIP_40051
+Added post-defeat for Huge Breasts Bunny street battle.
+First, lose to Huge Breasts Bunny in MOD quest battle or street battle. You'll get this card.
+It's a fairly normally usable player enhancement card.
+Put that card in your deck and use it in MOD quest battle or street battle Cammy battle (with Huge Breasts Bunny included).
+It's not just an enhancement card.
+The general atmosphere is similar to 2-1-A. Some gimmicks and presentations differ.
+Balanced on the premise of losing. Put it in your deck if you want to lose.
+Created from complete personal desire. Wanted a sweet situation.
+The in-game effect description text is deliberately made to look like a normal membership card. The true effect description is as follows:
+
+[0].(Permanent) Increase your player's HP by 10000 and your monsters' HP by 500. Also add 1000 HP to all Huge Breasts Bunnies.
+(On activation) Increase your player's ATK by 700. When money held is 100,000G or more, additionally increase your player's HP by 40000 and ATK by 1500. Also add 1000 HP to all Huge Breasts Bunnies.
+(If opponent's deck setup has no Huge Breasts Bunny)
+Grant player character weakness: Huge Breasts Bunny.5%
+(If opponent's deck setup has Huge Breasts Bunny)
+Grant your monsters "Weak to Boobs"
+If Huge Breasts Bunny is on opponent's field, grant player "Weak to Boobs" (20 turns), grant character weakness: Huge Breasts Bunny.50%.
+If not, special summon 1 Huge Breasts Bunny from opponent's hand or deck. [5]. triggers.
+
+｛1~5 only activate when Huge Breasts Bunny is on field｝
+[1].(Activation) Once per turn, can loop heal. Max recovery 72000. ATK increases by 5% of cumulative loop recovery amount, HP increases by 30% of recovery amount. Additionally, "Weak to Boobs" and "Head over Heels" (2 turns) are granted according to recovery amount.
+    Huge Breasts Bunny pours drinks on her chest and lets you drink in a pseudo-nursing situation.
+
+[2].At end of your turn, select opponent's Huge Breasts Bunny and perform loop drain event. Drain ends when ATK becomes 0.
+    Huge Breasts Bunnies are special summoned according to cumulative drain level. When there are 6 Huge Breasts Bunnies this way, you can choose special defeat. (Dialogue differs from Casino's Secret Fever)
+
+[3].When attacking Huge Breasts Bunny, roll 3D6 based on 1% of ATK value. If 1% of ATK>3D6, attack becomes invalid. When player attacks, compare with 5D6.
+    If attack is nullified, lower attacking card's ATK by 500 and grant "Weak to Boobs" and arousal. If "Weak to Boobs" is already granted, additionally grant charm.
+    ()
+
+[4].At start of each main phase, correct VIP guest classification (for MelMOD special processing). Grant player "Weak to Boobs" or grant character weakness: Huge Breasts Bunny.30%.
+
+[5].When Huge Breasts Bunny is summoned, grant player "Weak to Boobs" (20 turns), grant character weakness: Huge Breasts Bunny.30%.
