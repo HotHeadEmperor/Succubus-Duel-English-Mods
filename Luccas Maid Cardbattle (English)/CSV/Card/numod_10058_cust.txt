@@ -19,11 +19,11 @@ default
     レアリティ設定,SR
     攻撃エフェクト設定,&&セクシーエフェクト
 
-    効果設定,1,ignition,１ターンに１度、相手キャラクターを選択して発動できる。そのキャラクターに「おっぱいに弱い」を付与する。既に「おっぱいに弱い」状態の場合、「魅了」を付与する。既に「魅了」状態だった場合「早漏化」を付与する。
+    効果設定,1,ignition,Activate this ability once per turn. Inflict target opponent with “Weak to Boobs”. If that character already has “Weak to Boobs”; apply the “Charm” instead. If that character already has “Charm”; apply “Premature Ejaculation” instead.
     効果ターゲット設定,1,選択,相手キャラクター,1
     効果ターン内発動回数設定,1,1
     
-    効果設定,2,forceTrigger,１ターンに１度「おっぱいに弱い」状態の相手からの攻撃を無効にし、自身の攻撃力分のダメージを与える。
+    効果設定,2,forceTrigger,Once per turn; negate the attack of an opponent with “Weak to Boobs” and deal damage equal to your Attack stat to them.
     誘発効果設定,2,onAttack,
     効果条件設定,2,トリガー受動カード,==,自分,&&,トリガー能動カード.状態異常,==,おっぱいに弱い
     効果ターン内発動回数設定,2,1

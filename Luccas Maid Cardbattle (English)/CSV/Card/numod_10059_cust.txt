@@ -26,18 +26,18 @@ default
     レアリティ設定,UR
     攻撃エフェクト設定,&&セクシーエフェクト
 
-    効果設定,1,forceTrigger,このカードが場に出た時発動する。「{%%60023}」を１枚生成し手札に加える。
+    効果設定,1,forceTrigger, Activates when this card is put into play. Create one “{%%60023}” and add it to your hand.
     誘発効果設定,1,onAnySummon
     
-    効果設定,2,ignition,１ターンに１度、相手フィールド上の「魅了」状態のキャラクターを選択して発動できる。そのキャラクターに「早漏化」を付与する。
+    効果設定,2,ignition,Once per turn; you can select a character on your opponent’s field with the “Charm” status and activate this effect. Grant that character the “Premature Ejaculation” status.
     効果ターゲット設定,2,選択,相手キャラクター.?状態異常:魅了,1
     効果ターン内発動回数設定,2,1
 
-    効果設定,3,forceTrigger,相手の「魅了」状態のモンスターが破壊されたとき発動する。カードを１枚ドローする。
+    効果設定,3,forceTrigger,Activates when an opponent’s monster under the “Charm” effect is destroyed. Draw one card.
     誘発効果設定,3,onOtherMoveToGrave,
     効果条件設定,3,トリガー受動カード.所属,==,相手所属,&&,トリガー受動カード.?状態異常:魅了
 
-    効果設定,4,eternal,このカードが「早漏化」状態の相手に攻撃する場合、戦闘ダメージが３００増加する
+    効果設定,4,eternal,[4]. If this card attacks an opponent under the “Premature Ejaculation” effect; battle damage increases by 300.
     永続効果設定,自分,戦闘与ダメージ加算,x+300,(受動カード.?状態異常:早漏化,==,相手)
 
 
